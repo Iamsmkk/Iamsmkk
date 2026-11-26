@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 324" width="960" height="324" role="img" aria-labelledby="t d">
+<title id="t">Swapnil Kamthe</title><desc id="d">Computer science student exploring data science and AI. A neon skyline with a purple ringed planet and a teal perspective grid.</desc>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080921"/><stop offset=".54" stop-color="#17103b"/><stop offset="1" stop-color="#071629"/></linearGradient>
+<radialGradient id="mist"><stop stop-color="#633bf0" stop-opacity=".85"/><stop offset="1" stop-color="#633bf0" stop-opacity="0"/></radialGradient>
+<radialGradient id="planet" cx=".32" cy=".26" r=".8"><stop stop-color="#f6ccff"/><stop offset=".24" stop-color="#bc63ff"/><stop offset=".56" stop-color="#663bd4"/><stop offset="1" stop-color="#211843"/></radialGradient>
+<linearGradient id="neon" x2="1" y2="0"><stop stop-color="#79ffe1"/><stop offset="1" stop-color="#fc99ff"/></linearGradient>
+<linearGradient id="terrain" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#201240"/><stop offset="1" stop-color="#0b0e24"/></linearGradient>
+<clipPath id="frame"><rect x="1" y="1" width="958" height="322" rx="20"/></clipPath><clipPath id="disc"><circle cx="767" cy="133" r="78"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="324" fill="url(#sky)"/><ellipse cx="747" cy="128" rx="275" ry="184" fill="url(#mist)"/>
+<g fill="#cab5ff" opacity=".72"><circle cx="44" cy="35" r="1.4"/><circle cx="132" cy="32" r="1.4"/><circle cx="276" cy="41" r="1.5"/><circle cx="425" cy="48" r="1.2"/><circle cx="535" cy="29" r="1.9"/><circle cx="602" cy="83" r="1.5"/><circle cx="642" cy="45" r="1.4"/><circle cx="739" cy="28" r="1.8"/><circle cx="863" cy="39" r="1.6"/><circle cx="921" cy="57" r="2"/><circle cx="895" cy="141" r="1.4"/><circle cx="932" cy="196" r="1.2"/><circle cx="584" cy="181" r="1.7"/></g>
+<g fill="none" stroke="#a784ff" stroke-width="1.3" opacity=".66"><path d="M615 106l26 9 22-23M861 70l28 12 34-23"/><path d="M653 146h-26l-22 23h-21" stroke-dasharray="4 5"/></g>
+<ellipse cx="767" cy="133" rx="128" ry="35" transform="rotate(-19 767 133)" fill="none" stroke="#9862f4" stroke-width="2" opacity=".65"/>
+<circle cx="767" cy="133" r="78" fill="url(#planet)" stroke="#d4a0ff" stroke-opacity=".58"/>
+<g clip-path="url(#disc)" fill="none"><path d="M686 104q68 3 140-40m-140 58q49 8 106-21t88-27m-191 63q60 18 147-27m-155 48q55 22 149-15m-136 36q47 15 146-14" stroke="#efb8ff" stroke-width="3" opacity=".24"/><path d="M693 125q64 18 146-23M707 181q75 12 133-18" stroke="#99ffee" stroke-width="2" opacity=".38"/></g>
+<path d="M645 164c8 24 74 22 142-2s112-57 100-72" fill="none" stroke="#8b57f0" stroke-width="10" opacity=".32"/><path d="M645 164c8 24 74 22 142-2s112-57 100-72" fill="none" stroke="url(#neon)" stroke-width="3"/><circle cx="875" cy="115" r="5" fill="#a8ffea"/><circle cx="924" cy="58" r="2.8" fill="#fff"/><path d="M924 47v22m-11-11h22" stroke="#cba9ff" opacity=".85"/>
+<path d="M0 241L95 226l107 21 134-15 114 18 123-33 58 9 58-17 49 20 55-12 54 9 65-11 48 10v99H0z" fill="url(#terrain)"/><path d="M0 241L95 226l107 21 134-15 114 18 123-33 58 9 58-17 49 20 55-12 54 9 65-11 48 10" fill="none" stroke="#a868ee" opacity=".6"/>
+<g fill="none" stroke="#9566ed" stroke-opacity=".44"><path d="M0 253h960M0 266h960M0 282h960M0 302h960M0 323h960M686 227L393 324m306-95-210 95m224-94-132 94m147-94-53 94m68-94 26 94m-11-94 108 94m-93-94 186 91m-171-92 172 58"/></g>
+<g fill="#fdf7ff" font-family="system-ui,sans-serif"><text x="48" y="92" fill="#91ffe9" font-size="23" font-weight="700" letter-spacing="3">DATA SCIENCE &amp; AI</text><text x="44" y="164" font-size="69" font-weight="800" letter-spacing="-2">Swapnil Kamthe</text><path d="M49 187h108" stroke="url(#neon)" stroke-width="3" stroke-linecap="round"/><text x="48" y="221" font-size="23" fill="#d6ccef" font-weight="550">Computer Science student</text></g>
+</g><rect x="1" y="1" width="958" height="322" rx="20" fill="none" stroke="#6c52af"/>
+</svg>
