@@ -1,18 +1,33 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Iamsmkk/Iamsmkk/main/assets/profile-header.svg" alt="Swapnil Kamthe · Computer Science student · Data Science and AI" width="920">
+  <img src="https://raw.githubusercontent.com/Iamsmkk/Iamsmkk/main/assets/neon-portfolio.svg" alt="Swapnil Kamthe · Data Science and AI · Computer Science student" width="960">
 </p>
 
-I’m a computer science student at **Government College of Engineering, Chandrapur**. I use Python to explore datasets, build dashboards, and test machine learning ideas. I’m interested in **data science and AI internships**.
+<p align="center">
+  <a href="#featured-projects"><b>Projects</b></a> &nbsp;·&nbsp;
+  <a href="#tools-and-skills"><b>Tools &amp; skills</b></a> &nbsp;·&nbsp;
+  <a href="#github-activity"><b>GitHub activity</b></a> &nbsp;·&nbsp;
+  <a href="#try-the-csv-challenge"><b>Try the CSV challenge</b></a>
+</p>
 
-[Featured projects](#featured-projects) · [CSV challenge](#try-the-csv-challenge) · [GitHub activity](#github-activity)
+## About me
+
+I’m Swapnil, a Computer Science student at **Government College of Engineering, Chandrapur**. I like exploring messy datasets, building dashboards around the findings, and training small models to see what they learn. I’m interested in **data science and AI internships**.
+
+🏆 First prize in my college’s paper presentation competition for **Industry 4.0**.
+
+## Tools and skills
+
+![Python](https://img.shields.io/badge/Python-386ca1?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-4d347d?style=for-the-badge&logo=pandas&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-ba3858?style=for-the-badge&logo=streamlit&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-38468c?style=for-the-badge&logo=plotly&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-a92847?style=for-the-badge&logo=keras&logoColor=white) ![Git](https://img.shields.io/badge/Git-a13d30?style=for-the-badge&logo=git&logoColor=white)
+
+I use **Pandas and Plotly** to explore data, **Streamlit** to share findings, and **Keras** to experiment with models. I’m building my skills in **SQL** and **model evaluation**.
 
 ## Featured projects
 
 ### Telecom Churn Analysis
 
-[![3D churn chart. 42.41% churn without renewal and 11.50% with renewal, across a dataset of 3,333 customers.](https://raw.githubusercontent.com/Iamsmkk/Iamsmkk/main/assets/churn-in-3d.svg)](https://github.com/Iamsmkk/telecom-customer-churn-analysis)
+[![3D churn chart. Churn was 42.41% without contract renewal and 11.50% with renewal.](https://raw.githubusercontent.com/Iamsmkk/Iamsmkk/main/assets/churn-in-3d.svg)](https://github.com/Iamsmkk/telecom-customer-churn-analysis)
 
-I built a **Pandas, Streamlit, and Plotly** dashboard to compare churn across customer groups. [Explore the dashboard and dataset →](https://github.com/Iamsmkk/telecom-customer-churn-analysis)
+I explored **3,333 customer records** and built a dashboard to compare churn across customer groups. [Explore the dashboard and dataset →](https://github.com/Iamsmkk/telecom-customer-churn-analysis)
 
 <details>
 <summary><b>What would I investigate next?</b></summary>
@@ -41,17 +56,17 @@ I built a CSV analyzer using Python’s standard library. Can you spot which pro
 <details>
 <summary><b>Reveal the answer</b></summary>
 
-**Laptop and Phone appear four times each.** The report displays a single most frequent product. Looking at the source data is how you catch the tie.
+**Laptop and Phone appear four times each.** The report shows a single most frequent product. Looking at the source data is how you catch the tie.
 
 </details>
 
 ## GitHub activity
 
-[![Isometric activity calendar showing 21 commits across seven selected public projects from May 3 through November 26, 2026.](https://raw.githubusercontent.com/Iamsmkk/Iamsmkk/main/assets/public-activity.svg)](https://github.com/Iamsmkk?tab=repositories)
+[![3D calendar showing a snapshot of 21 commits across seven selected public projects, May–November 2026.](https://raw.githubusercontent.com/Iamsmkk/Iamsmkk/main/assets/public-activity.svg)](https://github.com/Iamsmkk?tab=repositories)
 
 <details>
-<summary><b>How this calendar was built</b></summary>
+<summary><b>How to read the 3D calendar</b></summary>
 
-This is a snapshot of commit history from seven selected public project repositories, grouped by UTC date. Each day is a block. Taller blocks represent more commits. The isometric layout is inspired by [lowlighter/metrics](https://github.com/lowlighter/metrics).
+Each block represents one day. Taller blocks show more commits on that date. The card is a May–November 2026 snapshot of seven selected repositories. The layout is inspired by [lowlighter/metrics](https://github.com/lowlighter/metrics).
 
 </details>
