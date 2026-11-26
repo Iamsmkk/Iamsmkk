@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" role="img" aria-labelledby="title desc">
+<title id="title">Telecom churn by contract renewal</title><desc id="desc">Of 3,333 customers, 14.49% churned. Churn was 42.41% for customers who did not renew and 11.50% for customers who renewed.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071429"/><stop offset="1" stop-color="#182342"/></linearGradient></defs>
+<rect x="1" y="1" width="918" height="358" rx="25" fill="url(#bg)" stroke="#354363"/>
+<g font-family="system-ui, sans-serif">
+<text x="42" y="55" fill="#a9bbd8" font-size="19" font-weight="650" letter-spacing="1.5">TELECOM CASE STUDY</text>
+<text x="42" y="111" fill="#f6f9ff" font-size="42" font-weight="750">Churn by</text>
+<text x="42" y="157" fill="#f6f9ff" font-size="42" font-weight="750">contract renewal</text>
+<path d="M42 193h275" stroke="#435274"/>
+<text x="42" y="247" fill="#f6f9ff" font-size="36" font-weight="700">3,333</text>
+<text x="42" y="278" fill="#a9bbd8" font-size="20">customer records</text>
+<text x="42" y="330" fill="#a9bbd8" font-size="20">14.49% overall churn</text>
+<g stroke="#8295bc" stroke-opacity=".26" fill="none"><path d="M435 282h403l37-21H474z"/><path d="M435 236h403M435 190h403M435 144h403M435 98h403" stroke-dasharray="5 6"/></g>
+<g fill="#a9bbd8" font-size="16" text-anchor="end"><text x="424" y="287">0%</text><text x="424" y="241">10%</text><text x="424" y="195">20%</text><text x="424" y="149">30%</text><text x="424" y="103">40%</text></g>
+<path d="M487 282V86.91h106V282z" fill="#a58bfa"/><path d="M593 86.91l28-16V266l-28 16z" fill="#6a4ac7"/><path d="M487 86.91l28-16h106l-28 16z" fill="#d8ccff"/>
+<path d="M692 282v-52.9h106V282z" fill="#45dbc4"/><path d="M798 229.1l28-16V266l-28 16z" fill="#188d83"/><path d="M692 229.1l28-16h106l-28 16z" fill="#a2ffea"/>
+<g fill="#f6f9ff" text-anchor="middle" font-weight="700"><text x="553" y="56" font-size="28">42.41%</text><text x="758" y="198" font-size="28">11.50%</text><text x="540" y="321" font-size="20">No renewal</text><text x="745" y="321" font-size="20">Renewed</text></g>
+</g></svg>
